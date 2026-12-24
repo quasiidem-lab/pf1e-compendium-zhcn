@@ -123,18 +123,18 @@ const DOMAIN = new Map([
 ]);
 
 const CLASS = new Map([
-  ['adept', '导师'], ['alchemist', '炼金术士'], ['antipaladin', '反圣骑士'],
+  ['adept', '导师'], ['alchemist', '炼金术士'], ['antipaladin', '反圣武士'],
   ['arcanist', '奥能师'], ['barbarian', '野蛮人'], ['bard', '吟游诗人'],
-  ['bloodrager', '血脉狂怒者'], ['brawler', '拳师'], ['cavalier', '骑将'],
+  ['bloodrager', '血脉狂怒者'], ['brawler', '拳师'], ['cavalier', '骑士'],
   ['cleric', '牧师'], ['druid', '德鲁伊'], ['hunter', '猎人'],
   ['inquisitor', '审判者'], ['investigator', '调查员'], ['kineticist', '操念使'],
   ['magus', '魔战士'], ['medium', '通灵者'], ['mesmerist', '催眠师'],
   ['monk', '武僧'], ['ninja', '忍者'], ['oracle', '先知'],
-  ['occultist', '秘学士'], ['paladin', '圣骑士'], ['psychic', '异能者'],
+  ['occultist', '秘学士'], ['paladin', '圣武士'], ['psychic', '异能者'],
   ['ranger', '游侠'], ['rogue', '游荡者'], ['samurai', '武士'],
   ['shaman', '萨满'], ['skald', '歌者'], ['slayer', '杀手'],
   ['sorcerer', '术士'], ['spiritualist', '唤魂师'], ['summoner', '召唤师'],
-  ['summonerUnchained', '掉链召唤师'], ['swashbuckler', '游荡剑客'],
+  ['summonerUnchained', '召唤师 (Unchained)'], ['swashbuckler', '游荡剑客'],
   ['vigilante', '侠客'], ['warpriest', '战斗祭司'], ['witch', '女巫'],
   ['wizard', '法师'],
 ]);

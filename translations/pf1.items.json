@@ -1422,7 +1422,7 @@
    "description": "<p>&emsp;&emsp;<strong>价格：</strong> 1金币; <strong> 重量：</strong> 2磅。</p><p>&emsp;&emsp;这袋洗漱用品包括了一把梳子，一把剪刀，一把指甲锉，一块海绵，一面小镜子，肥皂，牙签和牙粉。</p>"
   },
   "Kit, Gunslinger's": {
-   "name": "铳士工具包（kit, Gunslinger's）",
+   "name": "枪手工具包（kit, Gunslinger's）",
    "description": "<p>&emsp;&emsp;<strong>价格：</strong> 26金币， <strong> 重量：</strong> 31磅。</p><p>&emsp;&emsp;该工具包包含了一个背包，一个铺盖卷，一个腰包，燧石和铁片，枪匠工具箱，铁壶，一套餐具，一个火药角，麻绳，火把（10），口粮（5天）和一个水袋。</p>"
   },
   "Kit, Gunsmith's": {

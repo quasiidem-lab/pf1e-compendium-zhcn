@@ -13,8 +13,8 @@
 ## 底稿译文：FVTT-CN
 
 CHM 未收录的条目，译文直接沿用 **FVTT-CN** 的
-[fvtt-cn/pf1e_compendium_chn](https://github.com/fvtt-cn/pf1e_compendium_chn)（v0.6.0）译稿，未改动文字，
-只修正了 `pf-content.pf-tables.json` 的 JSON 语法错误（对象结尾多余逗号，该文件在上游无法被解析）。
+[fvtt-cn/pf1e_compendium_chn](https://github.com/fvtt-cn/pf1e_compendium_chn)（v0.6.0）译稿，
+只把职业名等少数译名统一成本模组的写法（例：圣骑士→圣武士、骑将→骑士），并修正了 `pf-content.pf-tables.json` 的 JSON 语法错误（对象结尾多余逗号，该文件在上游无法被解析）。
 
 **致谢 FVTT-CN 制作组。** 上游项目的署名照录如下：
 
@@ -30,7 +30,7 @@ CHM 未收录的条目，译文直接沿用 **FVTT-CN** 的
 ## CHM 译文
 
 凡是**纯美苹果园 PF1 CHM 大全集**收录的条目，名称与内文改用 CHM 简体版的译文。
-目前涵盖专长与法术，其他类别会随 CHM 的条目索引逐步加入。
+目前涵盖专长、法术、职业变体、变体职业能力、种族特性与背景特性，其他类别会随 CHM 的条目索引逐步加入。
 
 **每一条 CHM 译文的结尾都附有出处行**，列出：
 
